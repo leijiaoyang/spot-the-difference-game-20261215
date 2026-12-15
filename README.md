@@ -2,7 +2,7 @@
 
 [![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
 [![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/leijiaoyang/spot-the-difference-game-20261215/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/leijiaoyang/spot-the-difference-game-20261215/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
 
 A spot-the-difference voyage through a hand-drawn atlas. Six plates —
 Lantern Harbour, Marigold Market, the Glasshouse Garden, Observatory Hill,
